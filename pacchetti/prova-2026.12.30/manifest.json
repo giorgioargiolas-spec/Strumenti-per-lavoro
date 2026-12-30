@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "releaseId": "prova-2026.12.30",
+  "data": "2026-12-30",
+  "fonte": "prova di firma",
+  "assets": [
+    {
+      "id": "tun",
+      "file": "tun.json",
+      "versione": "prova",
+      "dataDati": "2026-12-30",
+      "fonte": "prova di firma",
+      "bytes": 10568,
+      "sha256": "f1026e80df5d92d3ca43374341d977066c1081e25301f49ef9f5f1a4c45f130b"
+    }
+  ]
+}
