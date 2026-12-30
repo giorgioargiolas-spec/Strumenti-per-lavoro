@@ -2,11 +2,14 @@
 
 Repository pubblico con i pacchetti di dati aggiornabili dell'applicazione Ufficio Sinistri.
 
-Ogni pacchetto è in `pacchetti/<releaseId>/` ed è composto da:
+## Struttura
 
-- `manifest.json`: elenco dei dati, con dimensione, SHA-256, versione e fonte;
-- `manifest.sig`: firma Ed25519 del `manifest.json`;
-- i file dei dati indicati nel manifest.
+- `aggiornamenti.json`: catalogo firmato. Indica il pacchetto più recente (`ultimo`) e un numero di versione (`numero`) che cresce a ogni pubblicazione. L'applicazione rifiuta i cataloghi più vecchi.
+- `aggiornamenti.sig`: firma Ed25519 di `aggiornamenti.json`.
+- `pacchetti/<releaseId>/`: un pacchetto per ogni release, con:
+  - `manifest.json`: elenco dei dati, con dimensione, SHA-256, versione e fonte;
+  - `manifest.sig`: firma Ed25519 del `manifest.json`;
+  - i file dei dati indicati nel manifest.
 
 I pacchetti sono immutabili: una correzione produce un nuovo `releaseId`.
 
